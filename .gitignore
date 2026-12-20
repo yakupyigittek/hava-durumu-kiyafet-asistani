@@ -1,0 +1,60 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Env / secrets
+.env
+*.env
+
+# Firebase project configuration (generate locally with FlutterFire CLI)
+mobile/firebase.json
+mobile/lib/firebase_options.dart
+mobile/android/app/google-services.json
+mobile/ios/Runner/GoogleService-Info.plist
+mobile/macos/Runner/GoogleService-Info.plist
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+
+# Flutter / Dart build artifacts
+mobile/.dart_tool/
+mobile/.packages
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.metadata
+mobile/**/GeneratedPluginRegistrant.*
+
+# Android / iOS local files
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/app/debug/
+mobile/android/app/profile/
+mobile/android/app/release/
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/ios/Flutter/ephemeral/
+
+# Caches
+*.cache
+
+# Large local datasets (optional to version separately)
+kiyafet_dataset.zip
+raw_data/*.zip
+raw_data/images/
+raw_data/myntradataset/images/
+raw_data/myntradataset/styles.csv
